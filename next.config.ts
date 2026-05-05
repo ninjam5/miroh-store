@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  allowedDevOrigins: ["26.184.139.113"],
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
